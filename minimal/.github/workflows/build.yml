@@ -1,4 +1,4 @@
-name: Build Geode Mod
+name: Build Simple Geode Mod
 
 on:
   workflow_dispatch:
