@@ -1,0 +1,17 @@
+{
+	"geode": "2.2091",
+	"gd": {
+		"win": "2.2091",
+		"android": "2.2091",
+		"mac": "2.2091",
+		"ios": "2.2091"
+	},
+	"id": "claude.claudereplay",
+	"name": "ClaudeReplay",
+	"version": "1.0.0",
+	"developer": "Claude",
+	"description": "A replay bot for recording and playing back Geometry Dash runs, made for showcases. Vibecoded by Claude.",
+	"dependencies": {
+		"geode.node-ids": ">=v1.23.3"
+	}
+}
