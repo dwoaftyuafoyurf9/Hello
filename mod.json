@@ -6,11 +6,11 @@
 		"mac": "2.2091",
 		"ios": "2.2091"
 	},
-	"id": "claude.claudereplay",
-	"name": "ClaudeReplay",
+	"id": "teto.tetocounter",
+	"name": "Teto's Manual FWC",
 	"version": "1.0.0",
-	"developer": "Claude",
-	"description": "A replay bot for recording and playing back Geometry Dash runs, made for showcases. Vibecoded by Claude.",
+	"developer": "Teto",
+	"description": "Teto's Manual FWC Lets you Count Frames on a Jump, So you can figure out how hard a Jump Really Is. Mod in Development..",
 	"dependencies": {
 		"geode.node-ids": ">=v1.23.3"
 	}
