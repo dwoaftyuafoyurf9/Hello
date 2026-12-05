@@ -1,6 +1,6 @@
 #include "DarkPopup.hpp"
 
-#include "../State.hpp"
+#include "State.hpp"
 
 #include <Geode/ui/Notification.hpp>
 #include <algorithm>
