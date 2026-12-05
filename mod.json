@@ -6,11 +6,11 @@
 		"mac": "2.2091",
 		"ios": "2.2091"
 	},
-	"id": "teto.tetocounter",
-	"name": "Teto's Manual FWC",
+	"id": "teto.tetobot",
+	"name": "Teto's Replay",
 	"version": "1.0.0",
 	"developer": "Teto",
-	"description": "Teto's Manual FWC Lets you Count Frames on a Jump, So you can figure out how hard a Jump Really Is. Mod in Development..",
+	"description": "skibidi alpha",
 	"dependencies": {
 		"geode.node-ids": ">=v1.23.3"
 	}
